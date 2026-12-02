@@ -1,0 +1,20 @@
+{
+  "name": "@profullstack/gated-digital-assets",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Email-gated free downloads (ebooks, PDFs, kits): form guard, signed or stored download links, lead store, reader emails, team invites, CORS for brand sites, and an owner notice on every new subscriber.",
+  "keywords": ["lead-magnet", "ebook", "email-gate", "download", "double-opt-in", "profullstack"],
+  "repository": { "type": "git", "url": "git+https://github.com/profullstack/gated-digital-assets.git" },
+  "homepage": "https://github.com/profullstack/gated-digital-assets#readme",
+  "bugs": { "url": "https://github.com/profullstack/gated-digital-assets/issues" },
+  "license": "MIT",
+  "author": "Profullstack, Inc.",
+  "exports": {
+    ".": { "types": "./index.d.ts", "import": "./src/index.js" },
+    "./package.json": "./package.json"
+  },
+  "files": ["src", "index.d.ts", "README.md", "LICENSE"],
+  "sideEffects": false,
+  "engines": { "node": ">=18" },
+  "scripts": { "test": "node --test" }
+}
